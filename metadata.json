@@ -1,0 +1,6 @@
+{
+  "name": "Blackstone Marketing Agency",
+  "description": "Premium luxury digital marketing agency platform featuring a service portfolio, direct client booking, blog, and custom lead management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
